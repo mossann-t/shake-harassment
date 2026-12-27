@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Environment variables
+.env
+.env.*
+
+# Model weights
+*.pt
+
+# Generated outputs
+runs/
+outputs/

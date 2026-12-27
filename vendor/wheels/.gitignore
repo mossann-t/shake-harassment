@@ -1,0 +1,6 @@
+# Ignore locally built artifacts
+*
+
+# Keep documentation and ignore rules
+!.gitignore
+!README.md
